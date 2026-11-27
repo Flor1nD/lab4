@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Список для чтения</h1>
+
+    <div class="input-section">
+      <input type="text" id="input-title" placeholder="Название записи" autocomplete="off">
+      <button id="btn-add">Добавить</button>
+    </div>
+
+    <div class="filter-section">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="unread">К прочтению</button>
+      <button class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <div id="error-message" class="error-message" style="display: none;"></div>
+
+    <ul id="record-list"></ul>
+    <p id="empty-message" class="empty-message" style="display: none;">Нет записей</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

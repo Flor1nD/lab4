@@ -1,0 +1,30 @@
+# Игнорировать все папки, начинающиеся с "."
+.*/
+!.*
+!.gitignore
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build/dist
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# окружение
+.env
+.env.local
+.env.*.local
